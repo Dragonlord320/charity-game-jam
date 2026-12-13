@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Charity Game Jam</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/cc8c8a3a9b.js" crossorigin="anonymous"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap');
+        </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="home.html" id="navbar__logo"><i class="fa-solid fa-gamepad"></i>Charity Game Jam</a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="home.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="charity.html" class="navbar__links">Charity</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="rules.html" class="navbar__links">Rules</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="location.html" class="navbar__links">Location</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="participation.html" class="button">Participation</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="main">
+        <div class="main__container">
+            <div class="main__content">
+            <section class="hero">
+    <p class="hero__tagline">
+        CREATE. COLLABORATE. CONTRIBUTE.
+    </p>
+    <h1>Global Charity Game Jam</h1>
+    <p class="hero__description">
+        Bring your ideas to life, collaborate with
+        other developers and support a great cause.
+    </p>
+    <div class="hero__actions">
+        <a href="participation.html"
+           class="hero__button">
+            Get Involved
+        </a>
+        <a href="rules.html"
+           class="hero__button hero__button--secondary">
+            Explore the Rules
+        </a>
+    </div>
+    <p class="demo-notice">
+        Portfolio demonstration website
+    </p>
+</section>
+            <div class="countdown">
+    <h2>Event Countdown</h2>
+    <p>Countdown to the next Game Jam</p>
+    <div class="countdown__container">
+        <div class="countdown__box">
+            <span id="days">00</span>
+            <p>Days</p>
+        </div>
+        <div class="countdown__box">
+            <span id="hours">00</span>
+            <p>Hours</p>
+        </div>
+        <div class="countdown__box">
+            <span id="minutes">00</span>
+            <p>Minutes</p>
+        </div>
+        <div class="countdown__box">
+            <span id="seconds">00</span>
+            <p>Seconds</p>
+        </div>
+    </div>
+    <p id="countdown-message">
+        Demonstration event date: 26 August 2027
+    </p>
+</div>
+               <section class="home__about">
+    <h2>Discover the Game Jam</h2>
+    <p>
+        Game jams bring people together to learn,
+        experiment and create games in a welcoming
+        environment.
+    </p>
+    <div class="home__features">
+        <article class="home__feature">
+            <h3>Create</h3>
+            <p>
+                Experiment with new ideas and
+                turn them into playable games.
+            </p>
+        </article>
+        <article class="home__feature">
+            <h3>Collaborate</h3>
+            <p>
+                Meet other developers, share
+                knowledge and work together.
+            </p>
+        </article>
+        <article class="home__feature">
+            <h3>Contribute</h3>
+            <p>
+                Support creativity, innovation
+                and good causes through gaming.
+            </p>
+        </article>
+    </div>
+</section>
+<section class="home__support">
+    <h2>Support the Global Game Jam</h2>
+    <p>
+        Help support creativity, collaboration
+        and opportunities for game developers
+        around the world.
+    </p>
+    <a href="https://globalgamejam.org/donate"
+       class="hero__button"
+       target="_blank"
+       rel="noopener noreferrer">
+        Donate
+    </a>
+</section>
+                <section class="featured">
+    <h2>Featured Games</h2>
+    <p>Explore creations from previous Global Game Jams.</p>
+    <div class="featured__grid">
+        <article class="featured__card">
+            <img src="images/mainmenu.jpg"
+                 alt="Soul Searching game menu"
+                 class="featured__image"
+                 loading="lazy">
+            <div class="featured__content">
+                <h3>Soul Searching</h3>
+                <p>Global Game Jam 2022</p>
+                <a href="https://globalgamejam.org/2022/games/soul-searching-4"
+                   class="hero__button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Play Now
+                </a>
+            </div>
+        </article>
+        <article class="featured__card">
+            <img src="images/screenshot.png"
+                 alt="Will-On game screenshot"
+                 class="featured__image"
+                 loading="lazy">
+            <div class="featured__content">
+                <h3>Will-On</h3>
+                <p>Global Game Jam 2022</p>
+                <a href="https://globalgamejam.org/2022/games/will-5"
+                   class="hero__button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Play Now
+                </a>
+            </div>
+        </article>
+    </div>
+</section>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

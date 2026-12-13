@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Participation - Charity Game Jam</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/cc8c8a3a9b.js" crossorigin="anonymous"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap');
+        </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar__container">
+            <a href="index.html" id="navbar__logo"><i class="fa-solid fa-gamepad"></i>Charity Game Jam</a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar__menu">
+                <li class="navbar__item">
+                    <a href="index.html" class="navbar__links">Home</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="charity.html" class="navbar__links">Charity</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="rules.html" class="navbar__links">Rules</a>
+                </li>
+                <li class="navbar__item">
+                    <a href="location.html" class="navbar__links">Location</a>
+                </li>
+                <li class="navbar__btn">
+                    <a href="participation.html" class="button">Participation</a>
+                </li>
+            </ul>
+        </div>
+    </nav>    
+<div class="form">
+    <div class="form__container">
+        <form class="form__box" id="registration-form">
+            <h1 class="form__title">Join the Game Jam</h1>
+            <p class="form__description">
+                Create games, meet developers and support a great cause.
+            </p>
+            <div class="form__group">
+                <label for="name" class="form__label">
+                    Full name
+                </label>
+                <input type="text"
+                       id="name"
+                       class="form__input"
+                       placeholder="Enter your full name"
+                       required>
+            </div>
+            <div class="form__group">
+                <label for="email" class="form__label">
+                    Email address
+                </label>
+                <input type="email"
+                       id="email"
+                       class="form__input"
+                       placeholder="Enter your email address"
+                       required>
+            </div>
+            <div class="form__group">
+                <label for="experience" class="form__label">
+                    Game development experience
+                </label>
+                <select id="experience"
+                        class="form__input"
+                        required>
+                    <option value="">Select your experience</option>
+                    <option value="beginner">Complete beginner</option>
+                    <option value="intermediate">Some experience</option>
+                    <option value="experienced">Experienced developer</option>
+                </select>
+            </div>
+            <button type="submit" class="form__button">
+                Register Now
+            </button>
+            <p id="form-message" aria-live="polite"></p>
+            <div class="registration__stats">
+    <p>Saved demo registrations:</p>
+    <h2 id="registration-count">0</h2>
+    <button type="button" id="clear-registrations">
+        Clear demo registrations
+    </button>
+</div>
+<p class="demo-notice">
+    Portfolio demonstration. Please use fictional information.
+</p>
+        </form>
+        <section class="form__box registration__manager">
+    <h2>Registration Management</h2>
+    <p>View and manage your saved demonstration registrations.</p>
+    <div class="form__group">
+        <label for="registration-search" class="form__label">
+            Search participants
+        </label>
+        <input type="search"
+               id="registration-search"
+               class="form__input"
+               placeholder="Search by name">
+    </div>
+    <div class="form__group">
+        <label for="experience-filter" class="form__label">
+            Filter by experience
+        </label>
+        <select id="experience-filter" class="form__input">
+            <option value="all">All experience levels</option>
+            <option value="beginner">Complete beginner</option>
+            <option value="intermediate">Some experience</option>
+            <option value="experienced">Experienced developer</option>
+        </select>
+    </div>
+    <div id="registration-list"></div>
+</section>
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
